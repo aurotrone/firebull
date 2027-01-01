@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+workspace
+.sandbox
+.browser-libs
+.agentgit
+.venv
+__pycache__
+*.pyc
+*.log
+*.zip
+*.key
+*.pem
+eval_history.jsonl

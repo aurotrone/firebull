@@ -1,0 +1,16 @@
+.env
+.agentgit/
+.venv/
+__pycache__/
+*.pyc
+workspace/
+.browser-libs/
+.sandbox/
+
+.env.*
+vault.key
+vault.json
+browser_state.json
+*.local.json
+*.pem
+*.key
